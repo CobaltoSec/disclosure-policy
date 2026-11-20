@@ -1,6 +1,6 @@
 # CobaltoSec Responsible Disclosure Policy
 
-CobaltoSec is an independent security research team focused on AI/MCP attack surface vulnerabilities.
+CobaltoSec is the name under which Nicolás Padilla, an independent security researcher, publishes research on AI/MCP attack surface vulnerabilities.
 
 ---
 
